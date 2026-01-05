@@ -1,0 +1,90 @@
+Tính lượng Add cho Condition đặc biệt:
+	Tra obj (NGOẠI TRỪ CÁC OBJ Percent) đang xét trong Nutrient_Add.csv.
+	Trả về nếu tìm thấy, không thì trả về 0.
+
+Tính Energy:
+	Xét Age có nằm trong độ tuổi 0-0.999 hay không?
+	Nếu có thì tra Nutrient_KB.csv lấy Energy_Infant tương ứng.
+	Nếu không thì tra Nutrient_KB.csv lấy Energy tương ứng.
+	Tra value ứng với Activity_Level từ Activity_Level.csv.
+	Tính Energy = Energy tra từ Nutrient_KB x Weight x value ứng với Activity_Level + Add.
+
+Tính Protein_Percent_Min:
+	Tra Protein tương ứng từ Nutrient_KB.csv.
+	Tính Protein_Weight bằng Protein tương ứng từ Nutrient_KB.csv x Weight.
+	Tính Protein_Weight_Percent_Min = Protein_Weight x 4 / Energy x 100.
+	Protein_Percent_Min = Protein_Weight_Percent_Min.
+
+Tính Protein_Percent_Max:
+	Tra Protein_Percent_Max tương ứng từ Nutrient_KB.csv.
+
+Tính Protein:
+	Protein = Protein_Percent x Energy / 4 + Add.
+
+Tính các Amino_Acid:
+	Tra Amino_Acid cụ thể tương ứng từ Nutrient_KB.csv.
+	Amino_Acid cụ thể = Giá trị tra được x Weight + Add.
+
+Tính Lipid_Percent_Min:
+	Tra Lipid_Percent_Min tương ứng từ Nutrient_KB.csv.
+
+Tính Lipid_Percent_Max:
+	Tra Lipid_Percent_Max tương ứng từ Nutrient_KB.csv.
+
+Tính Lipid:
+	Lipid = Lipid_Percent x Energy / 9 + Add.
+
+Tính LA:
+	Tra LA tương ứng từ Nutrient_KB.csv.
+	LA = Giá trị tra được + Add.
+
+Tính ALA:
+	Tra ALA tương ứng từ Nutrient_KB.csv.
+	ALA = Giá trị tra được + Add.
+
+Tính Glucid_Percent_Min:
+	Tra Glucid_Percent_Min tương ứng từ Nutrient_KB.csv.
+
+Tính Glucid_Percent_Max:
+	Tra Glucid_Percent_Max tương ứng từ Nutrient_KB.csv.
+
+Tính Glucid:
+	Glucid = Glucid_Percent x Energy / 4 + Add.
+
+Tính Fiber:
+	Tra Fiber tương ứng từ Nutrient_KB.csv.
+	Fiber = Giá trị tra được + Add.
+
+Tính các Macro_Mineral:
+	Tra Macro_Mineral cụ thể tương ứng từ Nutrient_KB.csv.
+	Macro_Mineral cụ thể = Giá trị tra được + Add.
+
+Tính các Micro_Mineral:
+	Tra Micro_Mineral cụ thể tương ứng từ Nutrient_KB.csv.
+	Micro_Mineral cụ thể = Giá trị tra được + Add.
+
+Tính các Fat-soluble_Vitamin:
+	Tra Fat-soluble_Vitamin cụ thể tương ứng từ Nutrient_KB.csv.
+	Fat-soluble_Vitamin cụ thể = Giá trị tra được + Add.
+
+Tính các Water-soluble_Vitamin:
+	Tra Water-soluble_Vitamin cụ thể tương ứng từ Nutrient_KB.csv.
+	Water-soluble_Vitamin cụ thể = Giá trị tra được + Add.
+
+Tính các Electrolyte:
+	Tra Electrolyte cụ thể tương ứng từ Nutrient_KB.csv.
+	Electrolyte cụ thể = Giá trị tra được + Add.
+
+Tính Water:
+	Xét Age có thuộc 0.0-9.999 hay không?
+	Nếu có thì tra Water tương ứng với mức Weight từ Water_Children.csv.
+	Water = Lượng Water tính sẵn từ các mức trước đó(Chỗ này chắc if else 3 lần gì đó) + Water tương ứng với mức Weight từ Water_Children.csv x (Weight - mức Weight).
+	//Sẽ thành 3 trường hợp:
+	//0 + Water x (Weight - 0)
+	//1000 + Water x (Weight - 10)
+	//1500 + Water x (Weight - 20)
+	//Hiệu số Weight lấy phần nguyên
+	Nếu không thì tra Water tương ứng với Age từ Water.csv.
+	Water = Water tương ứng với Age từ Water.csv x Weight.
+
+

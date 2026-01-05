@@ -1,0 +1,6 @@
+Nutrient,Description
+Iron_10,"Loại khẩu phần có giá trị sinh học sắt trung bình (khoảng 10% sắt được hấp thu): Khi khẩu phần có lượng thịt hoặc cá từ 30g - 90g/ngày hoặc lượng vitamin C từr 25 mg -75 mg/ngày."
+Iron_15,"Loại khẩu phần có giá trị sinh học sắt cao (khoảng 15% sắt được hấp thu): Khi khẩu phần có lượng thịt hoặc cá > 90g/ngày hoặc lượng vitamin C > 75 mg/ngày."
+Zinc_Poor,"Hấp thu kém: giá trị sinh học kẽm thấp = 15 % (khẩu phần ít hoặc không có protein động vật hoặc cá)."
+Zinc_Moderate,"Hấp thu vừa: giá trị sinh học kẽm trung bình = 30 % (khẩu phần có vừa phải protid động vật hoặc cá: tỷ số phytate-kẽm phân tử là 5 : 15)."
+Zinc_Good,"Hấp thụ tốt: giá trị sinh học kẽm tốt = 50% (khẩu phần có nhiều protid động vật hoặc cá)."

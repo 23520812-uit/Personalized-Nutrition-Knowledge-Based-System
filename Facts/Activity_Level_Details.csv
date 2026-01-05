@@ -1,0 +1,7 @@
+Level,Gender,Description
+Low,Male,"Cán bộ/ nhân viên văn phòng (luật sư, bác sỹ, kế toán, giáo viên...), nhân viên bán hàng."
+Low,Female,"Cán bộ/ nhân viên văn phòng, nội trợ cơ giới, giáo viên và hầu hết các nghề khác."
+Moderate,Male,"Công nhân công nghiệp nhẹ, sinh viên, công nhân xây dựng, lao động nông nghiệp, chiến sĩ quân đội không trong chiến đấu luyện tập, đánh bắt cá/ thuỷ sản."
+Moderate,Female,"Công nhân công nghiệp nhẹ, nội trợ không cơ giới, sinh viên, công nhân cửa hàng bách hoá."
+High,Male,"Lao động nông nghiệp trong vụ thu hoạch, công nhân lâm nghiệp, lao động thể lực giản đơn, chiến sĩ quân đội trong chiến đấu/ luyện tập, công nhân mỏ, luyện thép, vận động viên thể thao, khai thác gỗ, kiếm củi, thợ rèn, kéo xe ba gác."
+High,Female,"Lao động nông nghiệp trong vụ thu hoạch, vũ nữ, vận động viên thể thao, công nhân xây dựng."

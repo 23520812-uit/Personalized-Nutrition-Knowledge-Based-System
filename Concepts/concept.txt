@@ -1,0 +1,133 @@
+User:{
+	Age: numeric,
+	Gender: Male/Female,
+	Weight: numeric,
+	Height: numeric,
+	Activity_Level: Low/Moderate/High,
+	Condition: Normal/Pregnant_T1/Pregnant_T2/Pregnant_T3/Lactating_T1/Lactating_T2,
+	//Pregnant_T1: 3 tháng đầu, Pregnant_T2: 3 tháng giữa, Pregnant_T3: 3 tháng cuối, Lactating_T1: 6 tháng đầu, Lactating_T2: 6 tháng cuối
+	Menses(Female only): Yes/No,
+	Nutrient_Requirement
+}:
+
+Nutrient_Requirement:{
+	Energy,
+	Protein,
+	Lipid,
+	Glucid,
+	Macro_Mineral,
+	Micro_Mineral,
+	Fat-soluble_Vitamin,
+	Water-soluble_Vitamin,
+	Electrolyte,
+	Water: numeric
+};
+
+Energy:{
+	Value: numeric,
+	Protein_Percent_Min: numeric,
+	Protein_Percent_Max: numeric,
+	Protein_Percent: numeric,
+	Lipid_Percent_Min: numeric,
+	Lipid_Percent_Max: numeric,
+	Lipid_Percent: numeric,
+	Glucid_Percent_Min: numeric,
+	Glucid_Percent_Max: numeric
+	Glucid_Percent: numeric
+};
+
+Protein:{
+	Value: numeric,
+	Amino_Acid
+};
+
+Amino_Acid:{
+	Histidine: numeric,
+	Isoleucine: numeric,
+	Leucine: numeric,
+	Lysine: numeric,
+	Methionine+Cysteine: numeric,
+	Phenylalanine+Tyrosine: numeric,
+	Threonine: numeric,
+	Tryptophan: numeric,
+	Valine: numeric
+};
+
+Lipid:{
+	Value: numeric,
+	SFA_Percent_Min: numeric,
+	SFA_Percent_Max: numeric,
+	SFA_Percent: numeric,
+	UFA_Percent_Min: numeric,
+	UFA_Percent_Max: numeric,
+	UFA_Percent: numeric,
+	LA: numeric,
+	ALA: numeric
+};
+
+Glucid:{
+	Value: numeric,
+	Fiber: numeric
+};
+
+Macro_Mineral:{
+	Calcium: numeric,
+	Phosphorus: numeric,
+	Magnesium: numeric
+};
+
+Micro_Mineral:{
+	Iron_10: numeric,
+	Iron_15: numeric,
+	Zinc_Poor: numeric,
+	Zinc_Moderate: numeric,
+	Zinc_Good: numeric,
+	Iodine: numeric,
+	Selenium: numeric,
+	Copper: numeric,
+	Chromium: numeric,
+	Manganese: numeric,
+	Fluoride: numeric
+};
+
+Fat-soluble_Vitamin:{
+	VitaminA: numeric,
+	VitaminD: numeric,
+	VitaminE: numeric,
+	VitaminK: numeric
+};
+
+Water-soluble_Vitamin:{
+	VitaminB1: numeric,
+	VitaminB2: numeric,
+	VitaminB3: numeric,
+	VitaminB5: numeric,
+	VitaminB6: numeric,
+	VitaminB7: numeric,
+	VitaminB9: numeric,
+	VitaminB12: numeric,
+	VitaminC: numeric,
+	Choline: numeric
+};
+
+Electrolyte:{
+	Salt: numeric,
+	Sodium: numeric,
+	Potassium: numeric,
+	Chloride: numeric
+};
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
