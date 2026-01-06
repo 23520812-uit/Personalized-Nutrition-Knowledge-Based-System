@@ -1,8 +1,3 @@
-"""
-Bộ máy suy luận cho Hệ thống Chuyên gia Dinh dưỡng.
-Thực hiện suy luận dựa trên luật, có thể giải thích, từng bước.
-"""
-
 from dataclasses import dataclass, field
 from typing import Dict, List, Optional, Tuple, Any
 import logging

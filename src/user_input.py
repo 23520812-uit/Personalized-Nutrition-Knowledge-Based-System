@@ -1,8 +1,3 @@
-"""
-User Input Data Structures for the Nutrition Expert System.
-Handles user profile validation and processing.
-"""
-
 from dataclasses import dataclass, field
 from datetime import date, datetime
 from typing import Optional, Literal

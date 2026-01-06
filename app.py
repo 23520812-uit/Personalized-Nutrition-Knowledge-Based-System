@@ -1,15 +1,9 @@
-"""
-Ứng dụng Hệ thống Chuyên gia Tư vấn Dinh dưỡng.
-Giao diện tương tác để đưa ra khuyến nghị dinh dưỡng cá nhân hóa.
-"""
-
 import streamlit as st
 from datetime import date, datetime
 import sys
 from pathlib import Path
 import pandas as pd
 
-# Thêm src vào path
 sys.path.insert(0, str(Path(__file__).parent))
 
 from src.user_input import UserProfile, Gender, ActivityLevel, Condition, parse_date
@@ -28,15 +22,12 @@ from src.config import (
     MACRO_BOUNDS,
 )
 
-# Cấu hình trang
 st.set_page_config(
     page_title="Hệ thống Tư vấn Dinh dưỡng",
-    page_icon="🥗",
     layout="wide",
     initial_sidebar_state="expanded"
 )
 
-# CSS tùy chỉnh - Tương thích cả Light và Dark theme
 st.markdown("""
 <style>
     /* CSS Variables cho theme */

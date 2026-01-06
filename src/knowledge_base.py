@@ -1,8 +1,3 @@
-"""
-Knowledge Base Module for the Nutrition Expert System.
-Handles loading and querying of fact tables from CSV files.
-"""
-
 import pandas as pd
 from typing import Optional, Dict, Any, List, Union
 from pathlib import Path
@@ -294,7 +289,6 @@ class KnowledgeBase:
         return sorted(df['Nutrient'].unique().tolist())
 
 
-# Singleton instance
 _kb_instance: Optional[KnowledgeBase] = None
 
 
