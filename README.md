@@ -129,4 +129,4 @@ MIT License
 
 ---
 
-**CS217 - Trí tuệ Nhân tạo** | Đại học Công nghệ Thông tin (UIT)
+**CS217 - Các hệ cơ sở tri thức** | Đại học Công nghệ Thông tin (UIT)
